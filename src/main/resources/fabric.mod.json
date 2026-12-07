@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "ecosurvie",
+	"version": "${version}",
+	"name": "Eco Survie",
+	"description": "Economie simple pour une survie entre amis : /sell, /shop, /ah, /daily, /bounty. 100% cote serveur, aucun mod client requis.",
+	"authors": ["Eco Survie"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["fr.ecosurvie.EcoSurvie"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
